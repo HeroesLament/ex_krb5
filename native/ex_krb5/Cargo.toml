@@ -1,0 +1,15 @@
+[package]
+name = "ex_krb5"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[lib]
+name = "ex_krb5"
+path = "src/lib.rs"
+crate-type = ["cdylib"]
+
+[dependencies]
+rustler = "0.36"
+core-foundation = "0.10"
+core-foundation-sys = "0.8"
